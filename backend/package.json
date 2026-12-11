@@ -1,0 +1,23 @@
+{
+  "name": "MedFinder",
+  "description": "An integrated system of finding doctors information in bangladesh.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "prod": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1",
+    "node": "^23.8.0",
+    "nodemon": "^3.1.9",
+    "path": "^0.12.7",
+    "url": "^0.11.4"
+  }
+}
